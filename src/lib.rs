@@ -12,6 +12,7 @@ pub mod hook;
 mod icons;
 mod keys;
 mod layer;
+mod list;
 mod log;
 mod logos;
 mod notice;
