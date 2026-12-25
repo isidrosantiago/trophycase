@@ -18,6 +18,7 @@ mod notice;
 mod pad;
 mod progress;
 mod runs;
+mod settings;
 mod theme;
 
 use achievements::TOTAL;
