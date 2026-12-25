@@ -5,8 +5,12 @@
 //! game's calls go through unchanged.
 
 mod achievements;
+mod canvas;
 pub mod game;
 pub mod hook;
+mod icons;
 mod log;
+mod logos;
 mod progress;
 mod runs;
+mod theme;
