@@ -3,3 +3,6 @@
 //! It listens to what the game reports to Xbox, keeps the progress in a file
 //! of its own, shows a pop-up for each unlock, and has a list of them all. The
 //! game's calls go through unchanged.
+
+pub mod game;
+pub mod hook;
