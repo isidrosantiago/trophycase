@@ -4,5 +4,9 @@
 //! of its own, shows a pop-up for each unlock, and has a list of them all. The
 //! game's calls go through unchanged.
 
+mod achievements;
 pub mod game;
 pub mod hook;
+mod log;
+mod progress;
+mod runs;
