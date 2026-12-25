@@ -81,6 +81,9 @@ to a release.
 
 ## Build
 
+Needs [Rust](https://rustup.rs) on Windows, and a resource compiler for the DLL's version details: `rc` from the
+Windows SDK, or `windres` from MinGW with Rust's GNU toolchain.
+
 Build it with `cargo build --release` and put `target/release/trophycase.dll` in VODKA's `mods` folder. The log
 and your progress are in `mods/trophycase`. `cargo test -- --ignored` checks the addresses against the game
 image in VODKA's cache.
